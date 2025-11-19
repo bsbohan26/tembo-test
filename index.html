@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Frontend App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simple Frontend Application</h1>
+            <p class="subtitle">Connected to Node.js Backend</p>
+        </header>
+
+        <main>
+            <section class="api-section">
+                <h2>API Connection Test</h2>
+                <div class="form-group">
+                    <label for="apiUrl">Backend API URL:</label>
+                    <input type="text" id="apiUrl" placeholder="http://localhost:3000/api" value="http://localhost:3000/api">
+                </div>
+                <button id="testConnection" class="btn btn-primary">Test Connection</button>
+                <div id="connectionStatus" class="status-message"></div>
+            </section>
+
+            <section class="data-section">
+                <h2>Data Operations</h2>
+                <div class="form-group">
+                    <label for="dataInput">Enter Data:</label>
+                    <textarea id="dataInput" rows="4" placeholder="Enter data to send to backend..."></textarea>
+                </div>
+                <div class="button-group">
+                    <button id="sendData" class="btn btn-success">Send Data</button>
+                    <button id="fetchData" class="btn btn-info">Fetch Data</button>
+                </div>
+                <div id="dataStatus" class="status-message"></div>
+            </section>
+
+            <section class="response-section">
+                <h2>Response from Backend</h2>
+                <div id="responseDisplay" class="response-box">
+                    <p class="placeholder">Response will appear here...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Simple Frontend App</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

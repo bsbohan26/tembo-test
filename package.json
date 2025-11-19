@@ -1,0 +1,21 @@
+{
+  "name": "simple-frontend-app",
+  "version": "1.0.0",
+  "description": "A simple frontend application for connecting to Node.js backend",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -c-1",
+    "dev": "npx http-server -p 8080 -c-1 -o"
+  },
+  "keywords": [
+    "frontend",
+    "nodejs",
+    "api",
+    "simple"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
